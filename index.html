@@ -31,7 +31,7 @@ input:not([type=checkbox]),select,button{font:inherit;width:100%;min-height:44px
 .b{align-items:baseline;margin-top:auto;padding-top:8px}.p{font-weight:700;font-size:18px;color:var(--ac)}.b s{font-size:13px;color:var(--sub);margin-right:6px}
 .c a{font-size:13px;padding:6px 0;align-self:flex-start}
 #m{margin-top:14px;font-weight:600}[hidden]{display:none!important}
-.sh{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 24px;padding:0;margin:0;list-style:none}.sh li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}.sh span{display:block}
+.sh{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:0 24px;padding:0;margin:0;list-style:none}.sh li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}.sh span{display:block}.sh .gh{grid-column:1/-1;margin-top:18px;padding:6px 0;border-bottom:2px solid currentColor;font-weight:700;font-size:16px}
 @media(max-width:760px){#f{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head><body>
 <div class="top"><header class="w">
@@ -69,14 +69,14 @@ const S=[
 ["かねだい伊勢原店","https://kanedai-isehara.com/newitem/reptiles/ballpython/",[1,2,3],"神奈川県伊勢原市 / 1日 11:00–18:00、2・3日 11:00–19:00","生体30%割引クーポンの利用には公式LINEの登録が必要です。取り置き・売約は不可で、一部に割引対象外の個体があります。1月1日19時半ごろにお店のサイトで「販売済み」だった40匹は外しています。"],
 ["DREAM REPTILES","https://dream-reptiles.com/%EF%BC%92%EF%BC%90%EF%BC%92%EF%BC%97%E6%96%B0%E6%98%A5%E5%88%9D%E5%A3%B2%E3%82%8A%EF%BC%81%E4%B8%89%E7%AE%87%E6%97%A5%EF%BC%91%E6%9C%88%EF%BC%91%EF%BD%A4%EF%BC%92%EF%BD%A4%EF%BC%93%E6%97%A5%E9%99%90/",[1,2,3],"石川県金沢市 / 1〜3日 11:00–17:00","三が日限定の目玉個体です。リスト外の生体も初売り価格になり、1日11時〜12時はさらに10%OFF(目玉個体は対象外)です。"],
 ["かねだい本町田店","https://x.com/K_HonmachidaRep",[2,3],"東京都町田市 / 2・3日(11:00–19:00)","爬虫類30%OFFです。1月1日夕方にお店のブログが公開した一覧と、Xで紹介された個体を載せています。価格はお店の表記です。一覧は「だいたい」とされ、載っていない個体がいることもあります。電話での取り置きはできません。"],
-["vbp","https://www.vbp.tokyo/",[2,3],"2・3日 13:00–18:00は予約なしで来店可","全個体が1匹10%、2匹20%、3匹以上30%OFFです(3日まで)。目安は1匹の場合で、掲載価格が割引前という前提(推測)で計算しています。来店者向けに最大40%OFFクーポンの福引もあります。"],
+["vbp","https://www.vbp.tokyo/",[2,3],"東京都杉並区 / 2・3日 13:00–18:00は予約なしで来店可","全個体が1匹10%、2匹20%、3匹以上30%OFFです(3日まで)。目安は1匹の場合で、掲載価格が割引前という前提(推測)で計算しています。来店者向けに最大40%OFFクーポンの福引もあります。"],
 ["雅Reptiles","https://docs.google.com/spreadsheets/d/1kjDCUd2cIwhm4lGY4tbX6rQn3tYql14ssvV8GeI1wAA/edit",[2],"千葉市中央区 / 2日 13:00–21:00のみ","店内オール10%引きに、はずれなし(最低10%引き)のサイコロが加わり、最低20%引きです。目安は20%引きで計算しています。お店の在庫表とサイトの販売個体一覧がもとで、更新日は確認できていません。中継販売は対象外です。"],
-["アンティル","https://x.com/AntilleReptiles/status/2138541792685650012",[3],"3日 13:00–19:00、初売りは9日まで(4日は定休)","初売り期間中は売約不可で、来店順の販売です。"],
+["アンティル","https://x.com/AntilleReptiles/status/2138541792685650012",[3],"東京都中野区 / 3日 13:00–19:00、初売りは9日まで(4日は定休)","初売り期間中は売約不可で、来店順の販売です。"],
 ["ヤネウラット(yaneurat)","https://x.com/yaneurat_TL/status/2138564324985655316",[2,3],"千葉県八街市のストックルーム / 2・3日 13:00–19:00","お品書きに載った初売り個体だけを載せています。お店のサイトにはほかの在庫もありますが、割引になるかは未確認です。"],
 ["爬虫類カフェVespa","https://reptilecafe-vespa.jp/reptiles_category/snake/",[2,3],"東京都町田市 / 2・3日(営業時間は未確認)","全生体27%OFFです。2日間限定の特価個体もありますが、内容は公開されていません。"],
 ["Basic(通販・予約販売)","https://basic-bp.com/shop/",[1,2,3,4],"オンラインの在庫一覧から公式LINEで問い合わせ / 年末年始SALEは1月まで","店頭の初売りではなく、年末年始SALEです。サイトでセール表示になっている個体だけを載せています。元の価格の記載はありません。"],
-["BP.ADDICT(予約制)","https://x.com/bbsmcb1/status/2136825507299865021",[1,3,4],"1・3・4日は予約すれば見学可","年末年始セールとして投稿された2匹です。セールの終了日は書かれていません。"],
-["マニアックレプタイルズ","http://maniacreptilesblog.blog41.fc2.com/blog-entry-362.html?sp",[3,4],"1月3日から営業、3・4日は18:00まで","年始セールのスペシャルピックアップ生体です。公式サイトの価格は税抜きで、現金払いなら消費税はお店が負担すると案内されています。年始セールも同じ扱いか、終了日、割引の条件は確認できていません。"],
+["BP.ADDICT(予約制)","https://x.com/bbsmcb1/status/2136825507299865021",[1,3,4],"埼玉県伊奈町 / 1・3・4日は予約すれば見学可","年末年始セールとして投稿された2匹です。セールの終了日は書かれていません。"],
+["マニアックレプタイルズ","http://maniacreptilesblog.blog41.fc2.com/blog-entry-362.html?sp",[3,4],"横浜市南区 / 1月3日から営業、3・4日は18:00まで","年始セールのスペシャルピックアップ生体です。公式サイトの価格は税抜きで、現金払いなら消費税はお店が負担すると案内されています。年始セールも同じ扱いか、終了日、割引の条件は確認できていません。"],
 ["KENNY 東京本店","https://hachu.jp/sales/blog-entry-20987-html-0f3b00d3",[2],"東京都北区 / 1日は休業、2日 10:00–20:00(3日以降の時間は未確認)","年末年始セールで、新入荷を除く生体が30%OFFです。12月30日のお店のブログに載った個体で、セール価格はお店の表記です。終了日は書かれていません。在庫は変わるため、来店前に問い合わせるようお店が案内しています。"],
 ["KENNY 幕張新都心店","https://x.com/kenny_makuhari/status/2138781136516268424",[1,2,3,4],"千葉市美浜区 / 1日から(営業時間、2日以降の営業、終了日は未確認)","明けましておめでとうセールの対象ボールパイソンで、10%OFFです。お店のブログに載った個体で、セール価格はお店の表記です(税込)。モルフ名は読みやすい表記に直しています。"],
 ["KENNY 佐野店","https://hachu.jp/sales",[1,2,3,4],"栃木県佐野市 / 年始セール(開始日、営業日、営業時間は未確認)","ボールパイソンは20%OFFです。お店のブログに載った個体で、セール価格はお店の表記です。税込かどうかの記載はありません。対象個体が売り切れしだい終了です。"],
@@ -96,45 +96,54 @@ const S=[
 ["R&M Reptiles","https://x.com/reptiles_r78793/status/2138910613862842808",[],"長野県のブリーダー / 期間と見学できる日は未確認","1月1日にSALEとしてXに投稿された2匹です。ほかの生体も安くなると案内しています。元の価格の記載はありません。来店は事前に連絡してください。"],
 ["かねだい海老名店","https://petshop-kanedai.jp/comec/products/list?name=%E3%83%9C%E3%83%BC%E3%83%AB%E3%83%91%E3%82%A4%E3%82%BD%E3%83%B3",[1,2],"神奈川県海老名市 / 1・2日(1日は 11:00–18:00、2日は 11:00–19:00)","店舗の爬虫類30%OFFの対象日です(公式LINEの登録が必要)。かねだいの通販サイトに載っている個体と価格をもとに、目安を計算しています。サイトの更新日は確認できず、一部に割引対象外の個体もあります。来店前に在庫をお店に確認してください。"]];
 const O=[
-["GREED reptiles(埼玉県三芳町)","https://x.com/GreedRepti2411/status/2135576543707701701","11日まで / 生体20%OFFで、ボールパイソンはさらに割引。公式サイトにはバタークラウンpossウーキー♀とパステルレッサーSNhetクラウン♂を掲載(価格の記載なし、更新日は未確認)。年始の営業日は未確認"],
-["REPTO 名古屋店","https://x.com/reptilestokyo_n/status/2137504510171869547","1〜3日 13:00–18:00 / 生体20〜70%OFF。特価個体の一部は公式LINEで先に公開。ボールの在庫は未確認"],
-["Axanthic Reptiles Gallery UROKO(静岡市)","https://x.com/Axanthic_UROKO/status/2136796021225095170","2〜11日、月・火は定休(11日は営業) / 新春初売り。12月にボールの即売会を開いたお店。割引の内容と在庫は未確認"],
+["東京都"],
 ["渋谷松濤爬虫類","https://x.com/shoto_reptiles/status/2138453593372164421","2・3日 13:00–20:00 / 店頭の全生体が15〜50%OFF、複数でさらに割引。ボール購入で中古用品の特典"],
-["Ballessed by Repsessed(茨城県水戸市)","https://x.com/repsessed2508/status/2138535359185297732","2・3日 13:00–22:00、4・5日 16:00–22:00 / ボールパイソン20%OFF"],
-["Reptile HAL(大阪)","https://x.com/HalReptile/status/2138680285613244683","1〜5日、完全予約制(DMで予約) / 新春SALE。1日は13:00から。ボールの在庫は未確認"],
-["USSI OSAKA","https://x.com/USSI_OSAKA/status/2137139166827687942","6日まで / 予約販売のボールパイソンが20%OFF(サイトの表示価格に適用済み)"],
-["LR Fukuoka","https://x.com/LR63112026/status/2138833012372775332","3〜5日 13:00–19:00 / じゃんけん抽選で店頭価格から10〜40%OFF(はずれなし)。3日は先着5名から1名に50%OFFの抽選(整理券は11:00から)"],
-["爬虫類倶楽部(中野・大宮・仙台など)","https://hachikura.com/","2〜11日 / 全生体が特価。大宮店は12月27日にボールの入荷を紹介。店により期間が違い、横須賀店は1日から、新潟店は2〜6日"],
-["Reptisick(栃木県壬生町)","https://x.com/Reptisick_/status/2138563090291798175","1・2日 12:00–20:00 / 3周年新年初売りセール。おみくじでさらに値引き"],
-["RFC(Reptisick店内に出店)","https://x.com/rfc2022_nobu/status/2138231383117950995","2日 12:00–20:00 / ボールパイソンも持参し、全生体が新春SALE対象"],
-["かねだいのほかの店舗","https://hachu.jp/sales","爬虫類30%OFFクーポン(公式LINE登録)の対象日: 草加は1〜3日、所沢は1・2日、桶川は2・3日、アクアパークは3日、戸田は1日と3日、八千代は1日のみ。どのお店も、通販サイトにボールの掲載なし"],
-["MONSTERS×MONSTER(茨城県土浦市)","https://x.com/aya_598/status/2138877240695996914","2〜4日 12:00–18:00 / ボールパイソン半額。個体の一覧は未公開"],
-["code:ZERO(徳島市、ボールパイソン専門店)","https://x.com/codeZERO0407/status/2138875782688620999","3〜5日 / 対象の1匹と飼育用品のセット(3名限定)、ペア割。店頭価格から最大15万円OFF。個体と価格の一覧は未確認"],
-["Repmoff(埼玉県本庄市)","https://x.com/Repmoff/status/2138819205248270407","1日のセールでボールパイソン20%OFF / 2日以降も続くかは未確認"],
-["DREXX(埼玉県戸田市)","https://x.com/DREXX_Toda/status/2138799022509097353","3日から / 新年初売りセール。ボールの新入荷あり。割引の内容は未確認"],
-["ペットアミ札幌発寒店","https://x.com/aqua_general2/status/2138917042061521268","2〜4日、2日は10:00から / 全生体30%OFF。ボールの在庫は未確認"],
-["D.N.A高知店","https://x.com/DNA20101025/status/2138937483882836349","2・3日 14:00–18:00 / 新春初売りセール。在庫にボールのバナナあり(1日のX)。お店のサイトにはブルーアイリューシ、スーパーバナナ、パステルラベンダー、パステル66%アザンゴーストも掲載。価格の記載はなく、更新日と、四万十本店・高知店のどちらの在庫かは未確認"],
-["ナナレプ(鳥取県米子市)","https://x.com/nanarep77/status/2138869408235962454","2日 15:00〜11日 / 新春セール。割引の内容とボールの在庫は未確認"],
-["ハープタイルラビリンス(東京・武蔵小金井)","https://x.com/FIVELaboratory/status/2138905523529679301","3〜17日 / 年始セール。ボールの在庫は未確認"],
-["ほかにセールがあるお店","https://hachu.jp/sales","ボールの在庫は未確認: 爬虫類クラブJ(千葉ニュータウン・千代田・吉岡)、LUCK UP Reptiles(東京、2〜11日)、Clutch Mate(小田原、2・3日)、Zero Reptiles(宮城、3日まで)、Odd eye(相模原、10日まで)、Mir J(大阪、16日まで)、LUMBERJACK(小金井、3日から)、リトルファーブル(静岡、3日から)、ぷちら(札幌、2日から)、オルカドラゴン(船橋、2日から)"],
-["SUNRIZE Ball Python","https://x.com/HIROHAR56366122/status/2137740381827825832","年末年始セール / 最初に出た1匹は売約済み。セール個体は今後Xに掲載予定"],
-["ボールの戯言","https://x.com/ballnozaregoto/status/2137518856520466552","1月10日まで / YouTubeのライブ配信で発表された合言葉で生体10%OFF"],
-["ペットショップ王子²(青森市)","https://x.com/ouji2pet/status/2138620591368479165","1〜3日 13:00–18:00 / 全生体20%OFF。ボールの在庫は未確認"],
-["アンテナ小倉","https://x.com/Antenna_kokura/status/2138273065838546984","2〜11日 / 全生体20%OFF。ボールの在庫は未確認"],
-["アンテナ井尻(福岡市)","https://x.com/antenna0830/status/2138258853854650446","2〜11日 / 全生体20%OFF。ボールの在庫は未確認"],
 ["Dips葛西店(東京都江戸川区)","https://x.com/Dips_kasai/status/2138533643463360649","1〜11日 / 全生体20%OFF。ヘビを迎えるとマウス3匹つき。ボールの在庫は未確認"],
-["ネイチャーズ岐阜店","https://x.com/gifunatures/status/2138500181108855134","2〜11日 / 生体20〜70%OFF。ボールの在庫は未確認"],
-["Reptiles美翔(福岡県)","https://x.com/Reptiles_mito/status/2136803906298773936","3日まで休みなく営業 / 値札のシールの色で10〜50%OFF。ボールの在庫は未確認"],
-["Evolution of Reptiles(岩手県)","https://x.com/aquarium_go/status/2138622080971337765","2〜5日 10:00–18:00 / 20〜50%OFFの個体あり。ボールの在庫は未確認"],
-["はちゅうるい屋(千葉県八街市)","https://x.com/hachuuruiya/status/2138549551183327274","3日 12:00–20:00 / 初売りセール。割引の内容とボールの在庫は未確認"],
-["Riri's Reptiles Familiar(北海道旭川市)","https://x.com/Rep_Familiar/status/2137831727938863557","1日から 10:00–20:00 / 初売りセール。割引の内容とボールの在庫は未確認"],
-["LINX(札幌市)","https://x.com/LINX_Sapporo/status/2137930024292638950","3・4日 14:00–18:00 / 先着5名に当日限りの生体20%OFF券、生体購入で福引。ボールの在庫は未確認"],
-["プラネット(兵庫県川西市)","https://hachu.jp/sales/2135310412749140159-844bd2cc","10日まで、3日までは休業 / 特価以外の生体は10%OFF。ボールの在庫は未確認"],
-["パライゾ(千葉県我孫子市)","https://x.com/paraiso_abiko/status/2131354986932224210","10日まで / 爬虫類の価格は店頭で相談。ボールの在庫は未確認"],
+["ハープタイルラビリンス(東京・武蔵小金井)","https://x.com/FIVELaboratory/status/2138905523529679301","3〜17日 / 年始セール。ボールの在庫は未確認"],
+["千葉県"],
 ["KENNY ワイルドファミリー店(千葉市中央区)","https://hachu.jp/sales/blog-entry-4431-html-93277c76","1日は休み、2日から 12:00–20:00、終了日は未発表 / チラシは幕張と同じで最大40%OFF(幕張のボールは10%OFF)。公式サイトに販売中のボール7匹"],
 ["KENNY ワンズモール稲毛店(千葉市)","https://hachu.jp/sales/blog-entry-997-html-aa914d55","1〜10日 / 最大30%OFF。LINE WORKS登録者に初売りクーポン(初売り特価の生体は対象外)。公式サイトに販売中のボール3匹"],
+["はちゅうるい屋(千葉県八街市)","https://x.com/hachuuruiya/status/2138549551183327274","3日 12:00–20:00 / 初売りセール。割引の内容とボールの在庫は未確認"],
+["パライゾ(千葉県我孫子市)","https://x.com/paraiso_abiko/status/2131354986932224210","10日まで / 爬虫類の価格は店頭で相談。ボールの在庫は未確認"],
+["埼玉県・茨城県・栃木県"],
+["GREED reptiles(埼玉県三芳町)","https://x.com/GreedRepti2411/status/2135576543707701701","11日まで / 生体20%OFFで、ボールパイソンはさらに割引。公式サイトにはバタークラウンpossウーキー♀とパステルレッサーSNhetクラウン♂を掲載(価格の記載なし、更新日は未確認)。年始の営業日は未確認"],
+["Repmoff(埼玉県本庄市)","https://x.com/Repmoff/status/2138819205248270407","1日のセールでボールパイソン20%OFF / 2日以降も続くかは未確認"],
+["DREXX(埼玉県戸田市)","https://x.com/DREXX_Toda/status/2138799022509097353","3日から / 新年初売りセール。ボールの新入荷あり。割引の内容は未確認"],
+["MONSTERS×MONSTER(茨城県土浦市)","https://x.com/aya_598/status/2138877240695996914","2〜4日 12:00–18:00 / ボールパイソン半額。個体の一覧は未公開"],
+["Ballessed by Repsessed(茨城県水戸市)","https://x.com/repsessed2508/status/2138535359185297732","2・3日 13:00–22:00、4・5日 16:00–22:00 / ボールパイソン20%OFF"],
+["Reptisick(栃木県壬生町)","https://x.com/Reptisick_/status/2138563090291798175","1・2日 12:00–20:00 / 3周年新年初売りセール。おみくじでさらに値引き"],
+["RFC(Reptisick店内に出店)","https://x.com/rfc2022_nobu/status/2138231383117950995","2日 12:00–20:00 / ボールパイソンも持参し、全生体が新春SALE対象"],
+["北海道・東北"],
+["ペットアミ札幌発寒店","https://x.com/aqua_general2/status/2138917042061521268","2〜4日、2日は10:00から / 全生体30%OFF。ボールの在庫は未確認"],
+["LINX(札幌市)","https://x.com/LINX_Sapporo/status/2137930024292638950","3・4日 14:00–18:00 / 先着5名に当日限りの生体20%OFF券、生体購入で福引。ボールの在庫は未確認"],
+["Riri's Reptiles Familiar(北海道旭川市)","https://x.com/Rep_Familiar/status/2137831727938863557","1日から 10:00–20:00 / 初売りセール。割引の内容とボールの在庫は未確認"],
+["ペットショップ王子²(青森市)","https://x.com/ouji2pet/status/2138620591368479165","1〜3日 13:00–18:00 / 全生体20%OFF。ボールの在庫は未確認"],
+["Evolution of Reptiles(岩手県)","https://x.com/aquarium_go/status/2138622080971337765","2〜5日 10:00–18:00 / 20〜50%OFFの個体あり。ボールの在庫は未確認"],
+["中部"],
+["REPTO 名古屋店","https://x.com/reptilestokyo_n/status/2137504510171869547","1〜3日 13:00–18:00 / 生体20〜70%OFF。特価個体の一部は公式LINEで先に公開。ボールの在庫は未確認"],
+["Axanthic Reptiles Gallery UROKO(静岡市)","https://x.com/Axanthic_UROKO/status/2136796021225095170","2〜11日、月・火は定休(11日は営業) / 新春初売り。12月にボールの即売会を開いたお店。割引の内容と在庫は未確認"],
+["ネイチャーズ岐阜店","https://x.com/gifunatures/status/2138500181108855134","2〜11日 / 生体20〜70%OFF。ボールの在庫は未確認"],
+["関西"],
+["Reptile HAL(大阪)","https://x.com/HalReptile/status/2138680285613244683","1〜5日、完全予約制(DMで予約) / 新春SALE。1日は13:00から。ボールの在庫は未確認"],
+["USSI OSAKA","https://x.com/USSI_OSAKA/status/2137139166827687942","6日まで / 予約販売のボールパイソンが20%OFF(サイトの表示価格に適用済み)"],
+["プラネット(兵庫県川西市)","https://hachu.jp/sales/2135310412749140159-844bd2cc","10日まで、3日までは休業 / 特価以外の生体は10%OFF。ボールの在庫は未確認"],
+["中国・四国"],
+["code:ZERO(徳島市、ボールパイソン専門店)","https://x.com/codeZERO0407/status/2138875782688620999","3〜5日 / 対象の1匹と飼育用品のセット(3名限定)、ペア割。店頭価格から最大15万円OFF。個体と価格の一覧は未確認"],
+["D.N.A高知店","https://x.com/DNA20101025/status/2138937483882836349","2・3日 14:00–18:00 / 新春初売りセール。在庫にボールのバナナあり(1日のX)。お店のサイトにはブルーアイリューシ、スーパーバナナ、パステルラベンダー、パステル66%アザンゴーストも掲載。価格の記載はなく、更新日と、四万十本店・高知店のどちらの在庫かは未確認"],
+["ナナレプ(鳥取県米子市)","https://x.com/nanarep77/status/2138869408235962454","2日 15:00〜11日 / 新春セール。割引の内容とボールの在庫は未確認"],
+["九州"],
+["LR Fukuoka","https://x.com/LR63112026/status/2138833012372775332","3〜5日 13:00–19:00 / じゃんけん抽選で店頭価格から10〜40%OFF(はずれなし)。3日は先着5名から1名に50%OFFの抽選(整理券は11:00から)"],
+["アンテナ小倉","https://x.com/Antenna_kokura/status/2138273065838546984","2〜11日 / 全生体20%OFF。ボールの在庫は未確認"],
+["アンテナ井尻(福岡市)","https://x.com/antenna0830/status/2138258853854650446","2〜11日 / 全生体20%OFF。ボールの在庫は未確認"],
+["Reptiles美翔(福岡県)","https://x.com/Reptiles_mito/status/2136803906298773936","3日まで休みなく営業 / 値札のシールの色で10〜50%OFF。ボールの在庫は未確認"],
+["BUDDY・Oasis(鹿児島県霧島市)","https://x.com/BUDDY_KAGOSHIMA/status/2138389591912837121","4〜11日 / 全生体30〜50%OFF。ボールの在庫は未確認"],
+["複数の店舗があるお店・所在地が未確認のお店"],
+["かねだいのほかの店舗","https://hachu.jp/sales","爬虫類30%OFFクーポン(公式LINE登録)の対象日: 草加は1〜3日、所沢は1・2日、桶川は2・3日、アクアパークは3日、戸田は1日と3日、八千代は1日のみ。どのお店も、通販サイトにボールの掲載なし"],
+["爬虫類倶楽部(中野・大宮・仙台など)","https://hachikura.com/","2〜11日 / 全生体が特価。大宮店は12月27日にボールの入荷を紹介。店により期間が違い、横須賀店は1日から、新潟店は2〜6日"],
+["SUNRIZE Ball Python","https://x.com/HIROHAR56366122/status/2137740381827825832","年末年始セール / 最初に出た1匹は売約済み。セール個体は今後Xに掲載予定"],
+["ボールの戯言","https://x.com/ballnozaregoto/status/2137518856520466552","1月10日まで / YouTubeのライブ配信で発表された合言葉で生体10%OFF"],
 ["割引の内容が未確認のお店","https://hachu.jp/sales","shelter(群馬県高崎市)は2・3日、爬虫類広場(大阪府和泉市)は2日から、トロピカル・ジェム(北海道)は2日から、リミックス(名古屋市)は2〜11日。ボールの在庫も未確認"],
-["BUDDY・Oasis(鹿児島県霧島市)","https://x.com/BUDDY_KAGOSHIMA/status/2138389591912837121","4〜11日 / 全生体30〜50%OFF。ボールの在庫は未確認"]];
+["ほかにセールがあるお店","https://hachu.jp/sales","ボールの在庫は未確認: 爬虫類クラブJ(千葉ニュータウン・千代田・吉岡)、LUCK UP Reptiles(東京、2〜11日)、Clutch Mate(小田原、2・3日)、Zero Reptiles(宮城、3日まで)、Odd eye(相模原、10日まで)、Mir J(大阪、16日まで)、LUMBERJACK(小金井、3日から)、リトルファーブル(静岡、3日から)、ぷちら(札幌、2日から)、オルカドラゴン(船橋、2日から)"]];
 // 各店のセール最終日(Sと同じ順)。翌日から一覧で隠す。BP.ADDICTは終了日の記載がないため、投稿にある最後の見学日。マニアックとKENNY7店は終了日が不明のため1月末(R&Mも同じ)
 const END=['2027-01-04','2027-01-03','2027-01-03','2027-01-03','2027-01-03','2027-01-02','2027-01-09','2027-01-03','2027-01-03','2027-01-31','2027-01-04','2027-01-31','2027-01-31','2027-01-31','2027-01-31','2027-01-31','2027-01-31','2027-01-31','2027-01-31','2027-01-11','2027-01-03','2027-01-03','2027-01-03','2027-01-03','2027-01-02','2027-01-03','2027-01-03','2027-01-03','2027-01-31','2027-01-02'];
 const today=new Date(Date.now()+9*36e5).toISOString().slice(0,10),over=i=>END[i]<today;
@@ -1264,9 +1273,19 @@ const D=[
 ];
 const $=i=>document.getElementById(i),E=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),Y=n=>'¥'+n.toLocaleString('en-US');
 const norm=v=>v.normalize('NFKC').toLowerCase().replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt()+96));
+// 地域ごとの並び(Sの番号)
+const A=[
+["東京都",[4,12,6,8,3,24,26,25,19]],
+["神奈川県",[1,11,29,21]],
+["千葉県",[5,7,13,17,20,22,23,27]],
+["埼玉県・栃木県",[15,16,10,14]],
+["中部・北陸・東北",[0,2,28,18]],
+["通販",[9]]
+];
+const rk=A.flatMap(a=>a[1]);D.sort((a,b)=>rk.indexOf(a[0])-rk.indexOf(b[0]));
 const T=D.map(r=>norm([r[1],r[2],r[3],r[10],S[r[0]][0]].join(' ')));
-S.forEach((s,i)=>{const n=D.filter(r=>r[0]===i).length;$('s').add(new Option(`${s[0]}(${n})`,i));$('sh').insertAdjacentHTML('beforeend',`<li><a href="${E(s[1])}" target="_blank" rel="noopener">${E(s[0])}</a> (${n}件)${over(i)?' セール終了':''}<span>${E(s[3])}</span><span class="sub">${E(s[4])}</span></li>`)});
-$('ot').innerHTML=O.map(o=>`<li><a href="${E(o[1])}" target="_blank" rel="noopener">${E(o[0])}</a><span class="sub">${E(o[2])}</span></li>`).join('');
+A.forEach(([g,l])=>{const og=document.createElement('optgroup');og.label=g;$('s').append(og);$('sh').insertAdjacentHTML('beforeend',`<li class="gh">${g}(${l.length}店)</li>`);l.forEach(i=>{const s=S[i],n=D.filter(r=>r[0]===i).length;og.append(new Option(`${s[0]}(${n})`,i));$('sh').insertAdjacentHTML('beforeend',`<li><a href="${E(s[1])}" target="_blank" rel="noopener">${E(s[0])}</a> (${n}件)${over(i)?' セール終了':''}<span>${E(s[3])}</span><span class="sub">${E(s[4])}</span></li>`)});});
+$('ot').innerHTML=O.map(o=>o.length<2?`<li class="gh">${E(o[0])}</li>`:`<li><a href="${E(o[1])}" target="_blank" rel="noopener">${E(o[0])}</a><span class="sub">${E(o[2])}</span></li>`).join('');
 let lim=120;const off=r=>r[5]?1-r[6]/r[5]:0;
 function draw(){
  const w=norm($('q').value).split(/\s+/).filter(Boolean),s=$('s').value,g=$('g').value,mx=+$('mx').value,o=$('o').value,dy=+$('dy').value;
